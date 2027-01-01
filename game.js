@@ -5,7 +5,8 @@ const tunnelDepth = 3
 const tunnelRadius = 1
 const readings = []
 for (let m = 0; m <= 40; m++){
-    readings.push(tunnelSignal(m,tunnelX,tunnelDepth,tunnelRadius))
+    const signal = tunnelSignal(m,tunnelX,tunnelDepth,tunnelRadius)
+    readings.push(takeReading(signal,true))
 }
 function toPixels(metres){
     return 50 + metres * 20
