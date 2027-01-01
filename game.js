@@ -17,14 +17,14 @@ function drawRoad(){
 function drawGraph () {
     ctx.beginPath()
     for (let i = 0; i < readings.length; i++) {
-        const x = 50 + i * 100
+        const x = toPixels(i * 5)
         const y = 250 - readings[i] * 2
         ctx.lineTo(x, y)
     }
     ctx.strokeStyle = "blue"
     ctx.stroke()
 for(let i = 0; i < readings.length; i++)
-{const x = 50 + i * 100
+{const x = toPixels(i * 5)
  const y = 250 - readings[i] * 2
   ctx.fillStyle = "blue"
     ctx.beginPath()
