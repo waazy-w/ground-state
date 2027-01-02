@@ -15,3 +15,16 @@ function mismatch(guessX,scans){
     }
     return total
 }
+
+function bestGuess(scans){
+    let best = 0
+    let lowest = Infinity
+    for(const guess of makeCandidates()){
+        const score = mismatch(guess,scans)
+        if(score < lowest){
+            lowest = score
+            best = guess
+        }
+    }
+    return best
+}
